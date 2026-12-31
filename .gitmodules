@@ -1,0 +1,6 @@
+[submodule "mongodb-shop-api"]
+	path = mongodb-shop-api
+	url = https://github.com/Ahmad-khalaf517/mongodb-shop-api.git
+[submodule "next-js"]
+	path = next-js
+	url = https://github.com/Ahmad-khalaf517/next-js.git
